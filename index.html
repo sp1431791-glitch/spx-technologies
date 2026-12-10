@@ -162,7 +162,7 @@
     border:1px solid var(--line); border-radius:var(--radius); padding:20px;
     background:linear-gradient(180deg,#14171d 0%,#0d0f13 100%);
   }
-  .price .amt{display:flex; align-items:baseline; gap:8px; margin:6px 0 2px}
+  .price .amt{display:flex; flex-wrap:wrap; align-items:baseline; gap:8px; margin:6px 0 2px}
   .price .amt b{font-size:30px; letter-spacing:-.03em; background:linear-gradient(180deg,#fff,#b9c0cb); -webkit-background-clip:text; background-clip:text; color:transparent}
   .price .amt small{color:var(--muted); font-size:12px}
   .price ul{margin:12px 0 0; padding:0; list-style:none}
@@ -194,6 +194,9 @@
     .brand{gap:8px}
     .brand-mark{width:26px;height:26px;font-size:11px;border-radius:7px}
     .nav-cta{padding:8px 11px; font-size:12.5px}
+    .hero-strip b{font-size:13.5px}
+    .hero-strip small{font-size:10.5px}
+    .hero-strip div{padding:12px 10px}
   }
   @media (min-width:760px){
     .hero{padding:64px 0 40px}
@@ -235,7 +238,7 @@
 
       <div class="hero-strip">
         <div><b>2 days</b><small>Website delivery</small></div>
-        <div><b>₹2,500</b><small>One-page site</small></div>
+        <div><b>On request</b><small>Rate on WhatsApp</small></div>
         <div><b>Direct</b><small>You talk to me</small></div>
       </div>
     </section>
@@ -333,7 +336,7 @@
       <div class="price-grid">
         <div class="price feature">
           <span class="mono">One-page website</span>
-          <div class="amt"><b>₹2,500</b><small>one time</small></div>
+          <div class="amt"><b>Ask for a rate</b><small>on WhatsApp</small></div>
           <ul>
             <li>Ready in 2 days</li>
             <li>Services, rates, timings, photos</li>
